@@ -2,6 +2,27 @@
 
 Newest first. Figures are percentages of position size. No trades are being placed.
 
+## 3 December 2026 - Track A's last question closed; a forward watch starts
+
+**Track A (new launches): a better exit doesn't rescue it. Closed.** The last open question was whether a smarter way of selling could turn the tokens that pass our filter profitable. Rules were written and committed before any result was looked at: seven exit rules, a pass bar, and data split by time, with the newest part held back.
+
+- Tested on 1,662 tokens our logger followed for two hours with real sell quotes (9-23 November, 15 days). Costs: an allowance for the gap between a quote and a real trade, plus network fees.
+- Seven exits: take-profit with a stop-loss (two versions), trailing stops (two widths), selling after 30 or 60 minutes, and selling in three steps as the price rises.
+- All seven lost money after costs: from -11.7% (take profit at 1.5x, stop at -25%) to -19.4% (sell after 60 minutes) on average per trade. None came close to the pass bar.
+- Selling early does cut losses. Holding for the full two hours lost 24.2% on average, and five of the seven rules beat selling at random times. But losing less is not winning.
+- One of eight allowed rules was left unused on purpose. The held-back data was never opened.
+
+**Decision:** Track A has no open questions left. The logger will be switched off on 31 December and its data archived. The stablecoin watch (Track B) keeps running.
+
+**Forward watch: Bitcoin when funding is negative (recording only, no money).** In November, one rule came close (Track E): hold Bitcoin only on days when futures traders' average funding rate over the previous seven days was negative, and sit in cash otherwise. It failed our test for luck (0.91 against 0.95) once we counted the 12 rules tried to find it, and the same rule failed on Ethereum, so it was not a pass.
+
+Instead of loosening the bar, we're testing the same rule, unchanged, on data that didn't exist when it was chosen. Rules were committed before the first day was recorded:
+
+- Recording starts 4 December 2026. One reading a day; no money placed.
+- Same trading costs as before. To pass, it must beat simply holding Bitcoin on a risk-adjusted basis, have a smaller worst fall, beat random timing with the same time in the market, beat its own opposite, and clear the luck test, still counting the 12 tries.
+- It is judged once, when there are both 180 days of records and at least 25 days in the market: June 2027 at the earliest, later if the signal is rarely on. If it hasn't been in the market for 25 days within two years, it closes as "not enough signals".
+- We won't post running results before then. Looking early and stopping when it looks good is one of the mistakes this method exists to prevent.
+
 ## 28 November 2026 - Correction: our "collapsed within 2 hours" figures were overstated
 
 An audit of the logger found a measuring error in how we judged what happened to a token in the two hours after a bot could have bought it. We compared later readings with one taken when the pool was first spotted, a few minutes *before* a bot could actually buy. New pump.fun launches often spike in their first minutes and fall back before that point. So a token still trading normally could be counted as collapsed, and its value after two hours looked lower than it was. The error grew in late November, as the pools we check were caught higher in their launch spike, which is why our daily figures seemed to get worse.
