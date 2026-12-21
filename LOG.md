@@ -2,6 +2,30 @@
 
 Newest first. Figures are percentages of position size. No trades are being placed.
 
+## 21 December 2026 - "Only trade the Migrated column": tested, and it fails
+
+**The advice.** A popular memecoin tip says to ignore brand-new launches and only buy tokens in the "Migrated" column: pump.fun tokens that finished their bonding curve and moved to a normal trading pool. The usual second half is "and only buy memes you recognise". That part can't be written down as a rule a computer could follow, so we didn't test it. This entry covers the "migrated only" part.
+
+**How we tested it.** As always, the rules were written and committed before we looked at any result: what counts as migrated, three ways of selling, the costs, and the pass bar. The data was split by date, and the newest part was held back for a final check.
+
+- Our logger has been following tokens that pass our safety filter for two hours each, pricing them with real sell quotes every couple of minutes. Those quotes already include pool fees and price impact. We added network fees on top.
+- Migrated = the token's pool is on PumpSwap (where pump.fun tokens move after the curve) and the token itself is a pump.fun token. Each token counted once.
+- 312 migrated tokens on 31 days (9 November - 9 December).
+- Three exits: hold for two hours; sell half at 2x and trail the rest; sell after 30 minutes.
+
+**Results (average per trade, after costs):**
+
+- Hold two hours: -58%. The typical (median) token was down about 91%. Only 11% made money.
+- Sell half at 2x, trail the rest: -37%.
+- Sell after 30 minutes: -31%.
+- None came close. The best one was no better than selling at a random moment, and all three failed our test for luck.
+- The migrated tokens did *worse* than the other tokens our logger followed on the same days. About four in ten migrated tokens were worth less than 5% of the stake, or could not be sold, at some point in the two hours, against about one in eleven of the others.
+- We checked that the collapse is real and not a quirk of the sell quotes: the plain price data tells the same story (median price after two hours about 12% of the entry price). For about 5% of tokens (17), the sell quotes and the price data disagreed. Valuing those at the price data instead moves the two-hour average from -58% to about -50%. No verdict changes.
+
+**Decision:** closed at the first stage. The held-back data was never opened. One caveat: our logger can only follow ten tokens at once, so this covers the migrated tokens it happened to pick up (first come, first served), not every migrated token.
+
+**What this means.** Finishing the bonding curve isn't a quality signal. In our data, migrated tokens fell harder than the rest. The logger still switches off on 31 December as planned.
+
 ## 3 December 2026 - Track A's last question closed; a forward watch starts
 
 **Track A (new launches): a better exit doesn't rescue it. Closed.** The last open question was whether a smarter way of selling could turn the tokens that pass our filter profitable. Rules were written and committed before any result was looked at: seven exit rules, a pass bar, and data split by time, with the newest part held back.

@@ -8,7 +8,7 @@ Read the [terms and disclaimer](DISCLAIMER.md) first.
 
 | Track | What | Stage |
 |---|---|---|
-| A | New-launch meme coins (Solana; Base paused 7 Nov) | **Retired 10 Nov 2026 by its pre-set stop rule** (see log). Follow-up study (6 rules, set in advance) closed 21 Nov: all lost money after costs. Exit study (7 exit rules, set in advance) **closed 3 Dec 2026**: all lost money after costs. The logger records Solana as a dataset until 31 Dec 2026. No trades. |
+| A | New-launch meme coins (Solana; Base paused 7 Nov) | **Retired 10 Nov 2026 by its pre-set stop rule** (see log). Follow-up study (6 rules, set in advance) closed 21 Nov: all lost money after costs. Exit study (7 exit rules, set in advance) **closed 3 Dec 2026**: all lost money after costs. Migrated-pools study (3 rules, set in advance) **closed 21 Dec 2026**: all lost money after costs. The logger records Solana as a dataset until 31 Dec 2026. No trades. |
 | B | Stablecoins | Depeg watch stays on (an alert needs two sources to agree). Order-book gap trade **closed 21 Nov 2026**: 0 of 2,028 readings profitable after fees. No trades. |
 | C | Established meme coins | Backtest with real costs done: the one surviving idea (buying sharp dips) failed the robustness check. Closed; the locked final data was never used. No trades. |
 | D | BTC/ETH trend-following | 10 rules + 1 volatility-sized; one survived design, failed validation on 2023-2024. **Closed 21 Nov 2026.** No trades. |
